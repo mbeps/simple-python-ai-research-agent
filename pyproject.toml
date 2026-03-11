@@ -1,7 +1,7 @@
 [project]
-name = "python-ai-agent"
+name = "simple-python-research-ai-agent"
 version = "0.1.0"
-description = "Learning how to build an AI agent using Python and LangChain."
+description = "Learning how to build an AI agent using Python and LangChain. This project is a simple implementation of an AI agent that can perform research tasks using various tools and APIs."
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
