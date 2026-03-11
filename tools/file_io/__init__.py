@@ -2,4 +2,4 @@
 
 from .text import save_tool
 
-__all__ = ["save_tool"]
+__all__: list[str] = ["save_tool"]

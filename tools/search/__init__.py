@@ -2,4 +2,4 @@
 
 from .duckduckgo import search_tool
 
-__all__ = ["search_tool"]
+__all__: list[str] = ["search_tool"]
